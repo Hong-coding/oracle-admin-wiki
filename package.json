@@ -1,0 +1,20 @@
+{
+  "name": "oracle-admin-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "오라클 ADMIN(DBA) 과정 수료를 준비하는 실습 중심 학습 위키",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs --host 0.0.0.0 --port 5189",
+    "build": "vitepress build docs",
+    "check": "node scripts/check-docs.mjs",
+    "fix:frontmatter": "node scripts/fix-frontmatter.mjs",
+    "preview": "vitepress preview docs --host 0.0.0.0 --port 5189"
+  },
+  "devDependencies": {
+    "mermaid": "12.1.0",
+    "typescript": "5.6.3",
+    "vitepress": "1.6.3",
+    "vue": "3.5.13"
+  }
+}

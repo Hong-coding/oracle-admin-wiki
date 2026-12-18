@@ -1,0 +1,27 @@
+/* 오라클 ADMIN 위키는 붉은 계열 강조로 다른 위키와 구분합니다. */
+:root {
+  --vp-c-brand-1: #b3361e;
+  --vp-c-brand-2: #cf4a2f;
+  --vp-c-brand-3: #96290f;
+  --vp-c-brand-soft: rgba(179, 54, 30, 0.12);
+  --vp-font-family-base: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: #f58f76;
+  --vp-c-brand-2: #f8ac98;
+  --vp-c-brand-3: #e0735a;
+  --vp-c-brand-soft: rgba(245, 143, 118, 0.16);
+}
+
+/* 한국어 본문 가독성: 줄간격을 조금 넓힙니다. */
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+/* 접기(정답) 블록을 눈에 띄게 */
+.vp-doc .details {
+  border-left: 4px solid var(--vp-c-brand-1);
+}

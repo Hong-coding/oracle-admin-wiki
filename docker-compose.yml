@@ -1,0 +1,7 @@
+services:
+  oracle-admin-wiki:
+    build: .
+    container_name: oracle-admin-wiki
+    ports:
+      - "8099:80"
+    restart: unless-stopped
